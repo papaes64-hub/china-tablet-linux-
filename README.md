@@ -16,6 +16,10 @@ start with [docs/diagnostics.md](docs/diagnostics.md).
 
 ---
 
+## CapivaOS on the N4020 convertible
+
+The December Android field report covers touch, rotation, SOF audio, streaming video and the remaining on-screen keyboard issue. [CapivaOS GOLD hardware results](docs/capivaos-gold.md)
+
 ## Current status — 24 September 2026
 
 The main device is the **Intel Celeron N4020** tablet. Its current baseline is
