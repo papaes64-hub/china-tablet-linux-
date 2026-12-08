@@ -18,9 +18,9 @@ start with [docs/diagnostics.md](docs/diagnostics.md).
 
 ## CapivaOS on the N4020 convertible
 
-The December Android field report covers touch, rotation, SOF audio, streaming video and the remaining on-screen keyboard issue. [CapivaOS GOLD hardware results](docs/capivaos-gold.md)
+**GOLD RELEASE — 8 December 2026.** The owner confirmed the native Android 17 microG installation on the N4020, including Silead touch, rotation, SOF audio, streaming video and automatic on-screen keyboard switching in laptop, tablet and sideways orientations. The external SSD uses the left USB port; video uses the software decoding path. [CapivaOS GOLD hardware results, keyboard controller and image provenance](docs/capivaos-gold.md). This is a validated local configuration, not a published installable Android image; a full partition backup and restore trial remain outstanding.
 
-## Current status — 24 September 2026
+## Linux Mint status — 24 September 2026
 
 The main device is the **Intel Celeron N4020** tablet. Its current baseline is
 **Linux Mint 22.3 Zena, Cinnamon 6.6.9, X11**. The project Mint image was
@@ -202,7 +202,7 @@ does not contain a complete installer for each of them.
 A separate successful ChromeOS/Brunch experiment on an **N95** device is not
 evidence of compatibility with this N4020 tablet.
 
-The current focus is improving Mint's keyboard and touch gestures. Results
+The September Mint work focused on keyboard and touch gestures. Results
 from previous systems remain useful, but each change needs checking in the
 desktop session where it will actually run.
 
